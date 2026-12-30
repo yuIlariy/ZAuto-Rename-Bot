@@ -1,7 +1,7 @@
 #pyr
 wzgram[fast]
 pymongo>=4.20.3
-beanie>=2.2.0
+beanie>=2.4.0
 pydantic>=2.14.4
 dnspython>=2.9.2
 hachoir>=3.4.0
